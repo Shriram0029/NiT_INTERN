@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Hybrid GA-GWO 8D Search Space and Fitness">
+  <title>Hybrid GA-GWO 8D Search Space and Fitness</title>
+  <defs>
+    <pattern id="atlasGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#CBD5E1" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="atlasGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="260" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect width="1200" height="260" rx="14" fill="url(#atlasGrid)"/>
+
+  <text x="40" y="40" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B45309">HYBRID GA-GWO OPTIMIZER · 8D BOUNDED POLICY &amp; FITNESS WEIGHTS</text>
+
+  <rect x="40" y="68" width="550" height="156" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="60" y="96" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#0F766E">8D POLICY BOUNDS (configs/optimizer.yaml)</text>
+  <text x="60" y="124" font-family="ui-monospace, monospace" font-size="11.5" fill="#0F172A">• bt_ratio: [0.0, 1.0]      • bert_ratio: [0.0, 1.0]</text>
+  <text x="60" y="148" font-family="ui-monospace, monospace" font-size="11.5" fill="#0F172A">• budget: [1.0, 5.0]        • mask_prob: [0.05, 0.30]</text>
+  <text x="60" y="172" font-family="ui-monospace, monospace" font-size="11.5" fill="#0F172A">• semantic_thresh: [0.70, 0.95] • entity_weight: [0.5, 1.0]</text>
+  <text x="60" y="196" font-family="ui-monospace, monospace" font-size="11.5" fill="#0F172A">• chunk_priority: [0.0, 1.0]   • lr: [1e-5, 5e-5]</text>
+
+  <rect x="610" y="68" width="550" height="156" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="630" y="96" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#B45309">MULTI-OBJECTIVE FITNESS WEIGHTS</text>
+  <text x="630" y="124" font-family="ui-monospace, monospace" font-size="12" fill="#0F172A">0.40 × Classification Improvement</text>
+  <text x="630" y="148" font-family="ui-monospace, monospace" font-size="12" fill="#0F172A">0.20 × Semantic Preservation</text>
+  <text x="630" y="172" font-family="ui-monospace, monospace" font-size="12" fill="#0F172A">0.20 × Entity Preservation (OTP, CARD, MONEY, ORG)</text>
+  <text x="630" y="196" font-family="ui-monospace, monospace" font-size="12" fill="#475569">0.10 × Diversity  |  0.10 × Cost Penalty</text>
+</svg>

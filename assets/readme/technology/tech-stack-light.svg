@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-label="Technology Ecosystem">
+  <title>Technology Ecosystem</title>
+  <defs>
+    <pattern id="atlasGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#CBD5E1" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="atlasGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="230" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect width="1200" height="230" rx="14" fill="url(#atlasGrid)"/>
+<text x="40" y="40" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2563EB">TECHNOLOGY ECOSYSTEM · VERIFIED REQUIREMENT.TXT</text>
+  <rect x="40" y="66" width="210" height="128" rx="10" fill="#FFFFFF" stroke="#0F766E"/>
+  <text x="56" y="96" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#0F766E">DEEP LEARNING</text>
+  <text x="56" y="128" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">PyTorch</text>
+  <text x="56" y="154" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Transformers (RoBERTa)</text>
+
+  <rect x="266" y="66" width="210" height="128" rx="10" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="282" y="96" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#2563EB">NLP &amp; AUGMENT</text>
+  <text x="282" y="128" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">nlpaug / sacremoses</text>
+  <text x="282" y="154" font-family="ui-monospace, monospace" font-size="12" fill="#475569">spaCy / Tokenizers</text>
+
+  <rect x="492" y="66" width="210" height="128" rx="10" fill="#FFFFFF" stroke="#B45309"/>
+  <text x="508" y="96" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#B45309">ML &amp; STATS</text>
+  <text x="508" y="128" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Scikit-learn</text>
+  <text x="508" y="154" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Statsmodels / SciPy</text>
+
+  <rect x="718" y="66" width="210" height="128" rx="10" fill="#FFFFFF" stroke="#0F766E"/>
+  <text x="734" y="96" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#0F766E">GRAPHS &amp; DATA</text>
+  <text x="734" y="128" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">NetworkX</text>
+  <text x="734" y="154" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Pandas / NumPy</text>
+
+  <rect x="944" y="66" width="210" height="128" rx="10" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="960" y="96" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#2563EB">VISUALIZATION</text>
+  <text x="960" y="128" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Matplotlib</text>
+  <text x="960" y="154" font-family="ui-monospace, monospace" font-size="12" fill="#475569">Seaborn / tqdm</text>
+</svg>
