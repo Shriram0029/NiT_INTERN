@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Engineering Research Atlas — Hybrid GA-GWO Augmentation Selection">
+  <title>Engineering Research Atlas — Hybrid GA-GWO Augmentation Selection</title>
+  <defs>
+    <pattern id="atlasGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#304657" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="atlasGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="340" rx="14" fill="#0B1420" stroke="#304657" stroke-width="1.5"/>
+  <rect width="1200" height="340" rx="14" fill="url(#atlasGrid)"/>
+
+  <rect x="44" y="42" width="320" height="28" rx="14" fill="#152536" stroke="#2DD4BF"/>
+  <circle cx="62" cy="56" r="4.5" fill="#2DD4BF">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="76" y="60" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#2DD4BF">ENGINEERING RESEARCH ATLAS · NLP</text>
+
+  <text x="44" y="114" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#F1F5F9">Nature-Inspired Augmentation</text>
+  <text x="44" y="156" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="url(#atlasGrad)">Selection for Cyber Banking</text>
+
+  <text x="44" y="198" font-family="system-ui, sans-serif" font-size="15" fill="#94A3B8">Hybrid Genetic Algorithm &amp; Grey Wolf Optimizer (GA-GWO) with FACI scoring,</text>
+  <text x="44" y="220" font-family="system-ui, sans-serif" font-size="15" fill="#94A3B8">Semantic Validation, Replay Buffer, and Incremental RoBERTa Classification.</text>
+
+  <rect x="44" y="248" width="150" height="32" rx="8" fill="#152536" stroke="#304657"/>
+  <text x="58" y="268" font-family="ui-monospace, monospace" font-size="12" fill="#F1F5F9">Hybrid GA-GWO</text>
+  <rect x="206" y="248" width="156" height="32" rx="8" fill="#152536" stroke="#304657"/>
+  <text x="220" y="268" font-family="ui-monospace, monospace" font-size="12" fill="#F1F5F9">5-Class CFPB</text>
+  <rect x="374" y="248" width="158" height="32" rx="8" fill="#152536" stroke="#304657"/>
+  <text x="388" y="268" font-family="ui-monospace, monospace" font-size="12" fill="#F1F5F9">8 Baselines</text>
+
+  <!-- Right: GA-GWO Optimization Loop -->
+  <g transform="translate(720, 42)">
+    <rect x="0" y="0" width="436" height="256" rx="12" fill="#152536" stroke="#304657"/>
+    <text x="18" y="26" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#94A3B8">ADAPTIVE OPTIMIZATION LOOP</text>
+
+    <line x1="110" y1="88" x2="326" y2="88" stroke="#2DD4BF" stroke-width="2"/>
+    <line x1="326" y1="88" x2="326" y2="196" stroke="#60A5FA" stroke-width="2"/>
+    <line x1="326" y1="196" x2="110" y2="196" stroke="#FBBF24" stroke-width="2"/>
+    <line x1="110" y1="196" x2="110" y2="88" stroke="#2DD4BF" stroke-width="2"/>
+
+    <circle r="4.5" fill="#2DD4BF">
+      <animateMotion dur="4.2s" repeatCount="indefinite" path="M 110 88 L 326 88 L 326 196 L 110 196 Z"/>
+    </circle>
+
+    <rect x="36" y="64" width="148" height="48" rx="8" fill="#1B3042" stroke="#2DD4BF"/>
+    <text x="110" y="92" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F1F5F9">FACI Scoring</text>
+
+    <rect x="252" y="64" width="148" height="48" rx="8" fill="#1B3042" stroke="#60A5FA"/>
+    <text x="326" y="92" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F1F5F9">GA-GWO Search</text>
+
+    <rect x="252" y="172" width="148" height="48" rx="8" fill="#1B3042" stroke="#FBBF24"/>
+    <text x="326" y="200" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F1F5F9">Sem. Validator</text>
+
+    <rect x="36" y="172" width="148" height="48" rx="8" fill="#1B3042" stroke="#2DD4BF"/>
+    <text x="110" y="200" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F1F5F9">RoBERTa + Replay</text>
+  </g>
+</svg>
